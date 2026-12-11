@@ -1,4 +1,4 @@
-# EV-Data-Analysis.
+
 # Electric Vehicle Data Analysis & Linear Regression Project
 
 This project was completed as part of the **MyGrowAI Data Analysis Internship Assignment** on **10 December 2026** using **Python, Visual Studio Code, Jupyter Notebook, and GitHub**.
